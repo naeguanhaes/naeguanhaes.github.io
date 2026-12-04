@@ -294,11 +294,12 @@ window.DADOS_EDITAIS = {
     },
     {
       titulo: 'Vestibular UEMG 2027',
-      resumo: 'Edital publicado em 27/11. Inscrições de 04 a 29/12/2026, em vestibular.uemg.br; prova em 17/01/2027, às 14h, também em Guanhães. Taxa de R$ 30, com isenção para quem fez o último ano do ensino médio em escola pública ou está no CadÚnico. 30 vagas pelo Vestibular em Direito e 30 em Engenharia Civil.',
+      resumo: 'Inscrições abertas de 04 a 29/12/2026, pela página do vestibular no site da MSCONCURSOS; prova em 17/01/2027, às 14h, também em Guanhães. Taxa de R$ 30, com isenção para quem fez o último ano do ensino médio em escola pública ou está no CadÚnico. 30 vagas pelo Vestibular em Direito e 30 em Engenharia Civil.',
       tipo: 'outro',
       encerra: '2027-01-17',
       link: 'vestibular.html',
-      publicado: '2026-11-27',
+      abre: '2026-12-04',
+      publicado: '2026-12-04',
       /* edital de 27/11: nos cartões fixos, conta o fim das inscrições e depois a prova */
       marcos: [
         { data: '2026-12-29', rotulo: 'para o fim das inscrições', hoje: 'Último dia de inscrição, até 23h59' },
@@ -310,7 +311,7 @@ window.DADOS_EDITAIS = {
         imagem: 'assets/eventos/vestibular-2027-560.webp',
         imagemAlt: 'Cartaz do Vestibular UEMG 2027: provas em 17 de janeiro, inscrições em vestibular.uemg.br',
         eyebrow: 'Vestibular UEMG 2027',
-        titulo: 'Vestibular 2027: saiu o edital, inscrições de 04 a 29/12',
+        titulo: 'Vestibular 2027: inscrições abertas até 29/12',
         texto: 'Universidade <b>pública e gratuita</b>, com Direito e Engenharia Civil à noite, aqui em Guanhães. <b>Inscrições de 04 a 29/12</b>, taxa de R$ 30 com isenção para escola pública, e <b>prova em 17/01, às 14h</b>, também em Guanhães.',
         numeros: [
           { n: '04 a 29/12', r: 'inscrições' },

@@ -19,6 +19,13 @@ window.DADOS_NOVIDADES = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      data: '2026-12-04',
+      titulo: 'Vestibular UEMG 2027: inscrições abertas',
+      texto: 'As inscrições abriram hoje e vão até as 23h59 de 29/12, pela página do vestibular no site da MSCONCURSOS. A página do Vestibular tem o botão de inscrição e o passo a passo.',
+      link: 'vestibular.html#inscricao',
+      textoLink: 'ver o passo a passo'
+    },
+    {
       data: '2026-12-03',
       titulo: 'Estágio no MPMG, Promotoria de Virginópolis',
       texto: 'Seleção de estagiários de Direito a partir do 5º período (Edital nº 1635/2026): bolsa de R$ 1.250 mais transporte, presencial ou remoto. Inscrições até 08/12 e prova em 11/12, às 14h.',

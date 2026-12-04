@@ -36,6 +36,14 @@ window.DADOS_AVISOS = {
   avisos: [
     {
       tipo: 'atencao',
+      de: '2026-12-04',
+      ate: '2026-12-29',
+      texto: 'Vestibular UEMG 2027: inscrições abertas até as 23h59 de 29/12, pela página do vestibular no site da MSCONCURSOS. Taxa de R$ 30, com isenção para escola pública.',
+      link: 'vestibular.html#inscricao',
+      textoLink: 'ver o passo a passo'
+    },
+    {
+      tipo: 'atencao',
       de: '2026-12-03',
       ate: '2026-12-08',
       texto: 'Estágio no MPMG em Virginópolis, para Direito a partir do 5º período: bolsa de R$ 1.250, inscrições prorrogadas até 08/12 e prova em 11/12.',

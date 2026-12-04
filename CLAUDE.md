@@ -855,6 +855,9 @@ disciplina, 2 pontos cada; redação de 60 pontos, 15 a 30 linhas, nota zero des
 prova). O item do painel perdeu `semContagem` e `fixo: false` e ganhou `marcos` (29/12 e 17/01). **Desde 27/11 os 9 arquivos de "Edital e anexos" estão no site** (pedido do coordenador), em
 `documentos/vestibular-2027/` (só o título trocado nos metadados; não tinham autoria pessoal), na seção `#arquivos` da página.
 Se a UEMG publicar retificação ou os formulários editáveis, trocar ou acrescentar o arquivo. A pasta "Partituras" (Música, BH) ficou de fora. O `nae:revisar-em` pede releitura em 04/12, 30/12, 18/01 e 20/02.
+**Inscrições abertas desde 04/12/2026** (aviso do coordenador): pela página do vestibular no site da MSCONCURSOS,
+`https://msconcursos.com.br/concurso/66/vestibular-uemg-2027` (botão "Fazer a inscrição" no topo, com `data-desde` 04/12 e
+`data-ate` 29/12; passo 1 da inscrição; aviso verde). Painel com `abre`/`publicado` 04/12.
 `kit-vestibular.html` continua oculto (material interno).
 
 **A aba do menu é um "adesivo" da campanha** (pedido do coordenador em 13/11: "algo diferente e
