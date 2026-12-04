@@ -761,6 +761,16 @@ página usa o link do Forms tirado das anotações do PDF, e a linha do link foi
 metadados de autoria. Cores da arte em `.pg-mpmg`; painel `tema: 'mpmg'`. O `nae:revisar-em` pede
 releitura em 16/11 (abertura), 24/11 (fim das inscrições) e 27/11 (depois da prova).
 
+**Estágio no MPMG em Virginópolis (no ar desde 03/12/2026):** `estagio-mpmg-virginopolis.html` (menu "Editais e bolsas",
+depois do TJMG, `data-ate="2026-12-11"`) divulga o Edital nº 1635/2026 (Ceaf), enviado digitalizado pelo coordenador: estágio de
+**graduação** em Direito a partir do 5º período, 1 vaga e cadastro de reserva na Promotoria de Justiça única de Virginópolis, bolsa de
+**R$ 1.250,00** + R$ 18,00 por dia presencial, 30 h semanais, **presencial ou remoto** (retificação de 17/11). Inscrições pelo Forms
+`vKERugK0DT` (com zero) **até 08/12** (retificação de 02/12; era 30/11); **prova em 11/12, às 14h** (retificação de 01/12), 90 min, 100
+pontos, mínimo 60, no salão do júri do Fórum (Rua Padre Félix, 362). Cotas 10% PcD e 30% negros (documentos para
+estagio-inscricao@mpmg.mp.br); dúvidas: pjvirginopolis@mpmg.mp.br. O PDF digitalizado (com marcações à mão) não foi publicado; os links
+levam ao portal do Ceaf. Logo oficial do MPMG em `assets/mpmg/logo-mpmg.webp` e `cartao-mpmg.webp` (tirada do SVG do portal do MPMG).
+Painel `tema: 'mpmg'`, com `marcos`. O `nae:revisar-em` pede releitura em 09/12 e 12/12.
+
 Demandas ao DA (11/11/2026): seção `#demandas` em `diretorio-academico.html` (aba "Demandas" na
 navegação do DA e botão no topo), a partir do comunicado do DA: canal oficial
 `ouvidoriadiretorioacademico2@gmail.com`, modelo em PDF em `documentos/da/` (sem metadados de

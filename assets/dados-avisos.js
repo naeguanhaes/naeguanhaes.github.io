@@ -35,6 +35,14 @@ window.DADOS_AVISOS = {
   faixaNoTopo: false,
   avisos: [
     {
+      tipo: 'atencao',
+      de: '2026-12-03',
+      ate: '2026-12-08',
+      texto: 'Estágio no MPMG em Virginópolis, para Direito a partir do 5º período: bolsa de R$ 1.250, inscrições prorrogadas até 08/12 e prova em 11/12.',
+      link: 'estagio-mpmg-virginopolis.html',
+      textoLink: 'ver quem pode'
+    },
+    {
       tipo: 'novidade',
       de: '2026-11-27',
       ate: '2027-02-27',

@@ -1103,6 +1103,7 @@
     'estagio-mpmg': { img: 'assets/stories/estagio-mpmg.jpg', ate: '2026-11-26' },
     'estagio-tre': { img: 'assets/stories/estagio-tre.jpg', ate: '2026-11-24' },
     'estagio-tjmg': { img: 'assets/stories/estagio-tjmg.jpg', ate: '2026-12-09' },
+    'estagio-mpmg-virginopolis': { img: 'assets/stories/estagio-mpmg-virginopolis.jpg', ate: '2026-12-08' },
     'letramento-racial': { img: 'assets/stories/letramento-racial.jpg', ate: '2026-11-27' },
     'vestibular-colaborador': { img: 'assets/stories/vestibular-colaborador.jpg', ate: '2027-01-03' },
     'permanencia': { img: 'assets/stories/permanencia.jpg', ate: '2026-11-11' },

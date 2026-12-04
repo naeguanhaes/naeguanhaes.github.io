@@ -43,6 +43,12 @@ window.DADOS_BUSCA = {
       k: 'organizacao diretorio academico da assembleia geral conca conselho centros academicos diretoria executiva cargos presidencia tesouraria secretariado'
     },
     {
+      t: 'Estágio no MPMG · Promotoria de Virginópolis',
+      d: 'Edital nº 1635/2026: estágio de Direito a partir do 5º período, bolsa de R$ 1.250 mais transporte, presencial ou remoto. Inscrições até 08/12 e prova em 11/12.',
+      u: 'estagio-mpmg-virginopolis.html',
+      k: 'estagio mpmg ministerio publico promotoria virginopolis direito bolsa graduacao 5 periodo prova formulario inscricao ceaf'
+    },
+    {
       t: '28º Seminário · certificado da palestra de abertura',
       d: 'Como baixar o certificado de participação na palestra de abertura do 28º Seminário de Pesquisa e Extensão, na pasta do Google Drive, até 27/02/2027.',
       u: 'seminario.html#certificado',

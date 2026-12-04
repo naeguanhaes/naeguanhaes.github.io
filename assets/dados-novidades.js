@@ -19,6 +19,13 @@ window.DADOS_NOVIDADES = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      data: '2026-12-03',
+      titulo: 'Estágio no MPMG, Promotoria de Virginópolis',
+      texto: 'Seleção de estagiários de Direito a partir do 5º período (Edital nº 1635/2026): bolsa de R$ 1.250 mais transporte, presencial ou remoto. Inscrições até 08/12 e prova em 11/12, às 14h.',
+      link: 'estagio-mpmg-virginopolis.html',
+      textoLink: 'ver quem pode e como se inscrever'
+    },
+    {
       data: '2026-11-27',
       titulo: '28º Seminário: certificado da palestra de abertura',
       texto: 'A organização do Seminário disponibilizou o certificado de participação na palestra de abertura numa pasta do Google Drive. O link fica no ar até 27/02/2027.',

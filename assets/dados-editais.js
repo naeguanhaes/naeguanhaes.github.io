@@ -30,6 +30,40 @@ window.DADOS_EDITAIS = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      titulo: 'Estágio no MPMG · Promotoria de Justiça de Virginópolis',
+      resumo: 'Edital nº 1635/2026: 1 vaga e cadastro de reserva para estudantes de Direito a partir do 5º período. Bolsa de R$ 1.250,00 + R$ 18,00 por dia presencial, 30 h semanais, presencial ou remoto. Inscrições pelo formulário do MPMG até 08/12; prova em 11/12, às 14h, no Fórum de Virginópolis.',
+      tipo: 'outro',
+      abre: '2026-11-26',
+      encerra: '2026-12-08',
+      link: 'estagio-mpmg-virginopolis.html',
+      publicado: '2026-12-03',
+      marcos: [
+        { data: '2026-12-08', rotulo: 'para o fim das inscrições', hoje: 'Último dia de inscrição' }
+      ],
+
+      destaque: {
+        tema: 'mpmg',
+        imagem: 'assets/mpmg/cartao-mpmg.webp',
+        imagemAlt: 'MPMG, Ministério Público do Estado de Minas Gerais',
+        fixoPosicao: 'center center',
+        eyebrow: 'Ministério Público de MG · Edital nº 1635/2026',
+        titulo: 'Estágio no MPMG em Virginópolis, a partir do 5º período',
+        texto: 'Bolsa de <b>R$ 1.250</b> mais transporte, 30 horas por semana, <b>presencial ou remoto</b>. Inscrições pelo formulário do MPMG <b>até 08/12</b> e prova em <b>11/12, às 14h</b>, no Fórum de Virginópolis.',
+        fixoTexto: 'Direito a partir do 5º período: bolsa de R$ 1.250, inscrições até 08/12 e prova em 11/12.',
+        numeros: [
+          { n: 'R$ 1.250', r: 'de bolsa por mês' },
+          { n: '08/12', r: 'fim das inscrições' },
+          { n: '11/12', r: 'prova, às 14h' }
+        ],
+        rotuloPrazo: 'para o fim das inscrições',
+        textoUltimoDia: 'Último dia de inscrição',
+        textoLonge: 'Inscrições até 08/12',
+        acao: 'Ver quem pode e como se inscrever',
+        extraTexto: 'Compartilhar no WhatsApp',
+        extraLink: 'https://wa.me/?text=%2AEst%C3%A1gio%20no%20MPMG%20%C2%B7%20Promotoria%20de%20Virgin%C3%B3polis%2A%0AO%20Minist%C3%A9rio%20P%C3%BAblico%20de%20Minas%20Gerais%20abriu%20sele%C3%A7%C3%A3o%20de%20estagi%C3%A1rios%20de%20Direito%20%28Edital%20n%C2%BA%201635%2F2026%29%3A%201%20vaga%20e%20cadastro%20de%20reserva.%0A%0A%E2%80%A2%20A%20partir%20do%205%C2%BA%20per%C3%ADodo%0A%E2%80%A2%20Bolsa%20de%20R%24%201.250%20%2B%20R%24%2018%20por%20dia%20de%20transporte%0A%E2%80%A2%2030%20horas%20por%20semana%2C%20presencial%20ou%20remoto%0A%E2%80%A2%20Inscri%C3%A7%C3%B5es%20at%C3%A9%2008%2F12%2C%20pelo%20formul%C3%A1rio%20do%20MPMG%0A%E2%80%A2%20Prova%20em%2011%2F12%2C%20%C3%A0s%2014h%2C%20no%20F%C3%B3rum%20de%20Virgin%C3%B3polis%0A%0A%2AQuem%20pode%20e%20passo%20a%20passo%20no%20site%20do%20NAE%3A%2A%0Ahttps%3A%2F%2Fnaeguanhaes.github.io%2Festagio-mpmg-virginopolis.html%3Futm_source%3Dwhatsapp%26utm_campaign%3Destagio-mpmg-virginopolis'
+      }
+    },
+    {
       titulo: '28º Seminário de Pesquisa e Extensão · certificado da palestra de abertura',
       logo: 'assets/seminario/logo.webp',
       resumo: 'A ETOS disponibilizou o certificado de participação na palestra de abertura do 28º Seminário numa pasta do Google Drive. Baixe o seu até 27/02/2027: depois disso, o link sai do ar.',

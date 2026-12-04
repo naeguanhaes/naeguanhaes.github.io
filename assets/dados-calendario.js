@@ -94,6 +94,8 @@ window.DADOS_CALENDARIO = {
     { ini: '2026-11-26', fim: '2026-11-26', titulo: 'Tribunal do Júri: sessão aberta aos estudantes de Direito, às 9h', tipo: 'prazo', curto: 'Tribunal do Júri, às 9h', foraDaContagem: true },
     { ini: '2026-12-08', fim: '2026-12-08', titulo: 'Confraternização do Diretório Acadêmico, no horário do intervalo', tipo: 'letivo', curto: 'Confraternização do DA', marca: 'da' },
     { ini: '2026-11-27', fim: '2026-11-27', titulo: '1º Fórum Municipal de Letramento Racial, das 13h às 17h, na Câmara Municipal de Guanhães', tipo: 'letivo', curto: 'Fórum de Letramento Racial' },
+    { ini: '2026-11-26', fim: '2026-12-08', titulo: 'Estágio no MPMG (Promotoria de Virginópolis): inscrições pelo formulário do MPMG', tipo: 'prazo', curto: 'Estágio MPMG: inscrições' },
+    { ini: '2026-12-11', fim: '2026-12-11', titulo: 'Estágio no MPMG: prova às 14h, no salão do júri do Fórum de Virginópolis', tipo: 'prazo', curto: 'Estágio MPMG: prova, 14h' },
     { ini: '2026-12-04', fim: '2026-12-29', titulo: 'Vestibular UEMG 2027: inscrições em vestibular.uemg.br (das 12h de 04/12 às 23h59 de 29/12)', tipo: 'prazo', curto: 'Vestibular 2027: inscrições' },
     { ini: '2026-12-30', fim: '2026-12-30', titulo: 'Vestibular UEMG 2027: último dia para pagar a taxa de inscrição', tipo: 'prazo', curto: 'Vestibular: pagamento da taxa' },
     { ini: '2026-11-26', fim: '2026-11-30', titulo: 'Trabalhe no Vestibular UEMG 2027: inscrições para atendente presencial, no cadastro de colaboradores da MSCONCURSOS', tipo: 'prazo', curto: 'Vestibular: inscrição de atendente' },

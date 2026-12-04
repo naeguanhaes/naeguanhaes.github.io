@@ -5,7 +5,7 @@
    isso apaga o cache antigo e busca tudo de novo.
    ═══════════════════════════════════════════════════════ */
 
-var VERSAO = 'nae-v189';
+var VERSAO = 'nae-v190';
 
 /* Páginas que de propósito NÃO entram no cache do aparelho do aluno:
    ficam no ar e são baixadas só quando alguém abre. O arquivo do que
@@ -66,6 +66,7 @@ var ESSENCIAIS = [
   './da-organizacao.html',
   './vestibular-colaborador.html',
   './letramento-racial.html',
+  './estagio-mpmg-virginopolis.html',
   './glossario.html',
   './perguntas-frequentes.html',
   './formatura.html',
