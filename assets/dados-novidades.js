@@ -19,6 +19,20 @@ window.DADOS_NOVIDADES = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      data: '2026-12-08',
+      titulo: 'Estágio na UEMG: resultados atrasados',
+      texto: 'O resultado preliminar do cadastro de reserva, previsto para 04/12, ainda não saiu. Os resultados serão informados no site assim que forem divulgados e a situação se regularizar.',
+      link: 'estagio-inclua.html#resultados',
+      textoLink: 'ver a situação'
+    },
+    {
+      data: '2026-12-08',
+      titulo: 'Encontro Acadêmico do DA: 08/12, no intervalo',
+      texto: 'O Diretório Acadêmico convida docentes, discentes e demais colaboradores para um momento de partilha, integração e confraternização. Cada um traz uma coisa para compartilhar.',
+      link: 'diretorio-academico.html#acoes',
+      textoLink: 'ver as ações do DA'
+    },
+    {
       data: '2026-12-04',
       titulo: 'Vestibular UEMG 2027: inscrições abertas',
       texto: 'As inscrições abriram hoje e vão até as 23h59 de 29/12, pela página do vestibular no site da MSCONCURSOS. A página do Vestibular tem o botão de inscrição e o passo a passo.',

@@ -30,6 +30,38 @@ window.DADOS_EDITAIS = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      titulo: 'Encontro Acadêmico do DA · partilha, integração e confraternização',
+      org: 'da',
+      resumo: 'O Diretório Acadêmico convida docentes, discentes e demais colaboradores da UEMG Guanhães para a confraternização de terça, 08/12, no horário do intervalo. Cada um traz uma coisa para compartilhar.',
+      tipo: 'outro',
+      abre: '2026-12-08',
+      encerra: '2026-12-08',
+      link: 'diretorio-academico.html#encontro',
+      publicado: '2026-12-08',
+      naLista: false,
+
+      destaque: {
+        tema: 'da',
+        imagem: 'assets/da/encontro-academico-560.webp',
+        imagemAlt: 'Cartaz do Encontro Acadêmico do DA: 08/12, terça-feira, no intervalo. Cada um traz uma coisa para compartilhar.',
+        fixoPosicao: 'center 22%',
+        eyebrow: 'Diretório Acadêmico · convite a toda a Unidade',
+        titulo: 'Encontro Acadêmico: é hoje, no intervalo',
+        texto: 'Partilha, integração e confraternização com <b>docentes, discentes e demais colaboradores</b>. <b>Cada um traz uma coisa para compartilhar:</b> salgado, doce, bebida, petisco ou o que puder.',
+        fixoTexto: 'Confraternização do DA no intervalo. Cada um traz algo para compartilhar.',
+        numeros: [
+          { n: '08/12', r: 'terça-feira' },
+          { n: 'Intervalo', r: 'horário' },
+          { n: 'Todos', r: 'docentes, discentes e colaboradores' }
+        ],
+        rotuloPrazo: 'para o Encontro',
+        textoUltimoDia: 'É hoje, no horário do intervalo',
+        acao: 'Ver o convite',
+        extraTexto: 'Compartilhar no WhatsApp',
+        extraLink: 'https://wa.me/?text=%2AEncontro%20Acad%C3%AAmico%20%C2%B7%20Partilha%2C%20Integra%C3%A7%C3%A3o%20e%20Confraterniza%C3%A7%C3%A3o%2A%0AO%20Diret%C3%B3rio%20Acad%C3%AAmico%20convida%20docentes%2C%20discentes%20e%20demais%20colaboradores%20da%20UEMG%20Guanh%C3%A3es%20para%20um%20momento%20de%20partilha%20e%20integra%C3%A7%C3%A3o.%0A%0A%E2%80%A2%20Ter%C3%A7a%2C%2008%2F12%2C%20no%20hor%C3%A1rio%20do%20intervalo%0A%E2%80%A2%20Cada%20um%20traz%20uma%20coisa%20para%20compartilhar%3A%20salgado%2C%20doce%2C%20bebida%2C%20petisco%20ou%20o%20que%20puder%0A%0A%2AVeja%20o%20convite%20no%20site%20do%20NAE%3A%2A%0Ahttps%3A%2F%2Fnaeguanhaes.github.io%2Fdiretorio-academico.html%3Futm_source%3Dwhatsapp%26utm_campaign%3Dencontro%23encontro'
+      }
+    },
+    {
       titulo: 'Estágio no MPMG · Promotoria de Justiça de Virginópolis',
       resumo: 'Edital nº 1635/2026: 1 vaga e cadastro de reserva para estudantes de Direito a partir do 5º período. Bolsa de R$ 1.250,00 + R$ 18,00 por dia presencial, 30 h semanais, presencial ou remoto. Inscrições pelo formulário do MPMG até 08/12; prova em 11/12, às 14h, no Fórum de Virginópolis.',
       tipo: 'outro',
@@ -544,36 +576,28 @@ window.DADOS_EDITAIS = {
     },
     {
       titulo: 'Estágio Institucional na UEMG · Seleção 2027',
-      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Inscrições encerradas em 09/11; a convocação foi enviada por e-mail e a prova escrita é em 27/11, às 17h, na sala do 7º período de Direito. Resultado preliminar em 04/12 e final em 14/12.',
+      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Prova realizada em 27/11. Os resultados estão atrasados e serão informados aqui assim que saírem.',
       tipo: 'outro',
       abre: '2026-10-23',
       /* a inscrição fechou em 09/11; o item fica na inicial até o resultado final (pedido do coordenador em 24/11) */
-      encerra: '2026-12-14',
+      /* 08/12: resultados ATRASADOS, sem nova data. Fica até 31/12 ou até a situação se regularizar */
+      encerra: '2026-12-31',
       link: 'estagio-inclua.html',
-      publicado: '2026-11-24',
+      publicado: '2026-12-08',
       naLista: false,
-      /* a data que conta para os cartões fixos é a da prova, depois a dos resultados */
-      marcos: [
-        { data: '2026-11-27', rotulo: 'para a prova', hoje: 'Prova hoje, às 17h' },
-        { data: '2026-12-04', rotulo: 'para o resultado preliminar', hoje: 'Resultado preliminar hoje' },
-        { data: '2026-12-14', rotulo: 'para o resultado final', hoje: 'Resultado final hoje' }
-      ],
 
       destaque: {
         tema: 'selecao',
         imagem: 'assets/eventos/selecao-estagio-inclua-2027-pessoas.webp',
         imagemAlt: 'Ilustração de três estudantes conversando em volta de uma mesa com papéis e um notebook',
         eyebrow: 'Estágio Institucional na UEMG · Edital PROEX/COAC nº 07/2026',
-        titulo: 'Estágio na UEMG: prova em 27/11, às 17h',
-        texto: 'A convocação foi enviada pelo <b>e-mail institucional</b>. A prova escrita é na <b>sexta, 27/11, às 17h</b>, na <b>sala do 7º período de Direito</b>. Veja na página a lista dos inscritos de Guanhães, o cronograma e tudo o que for divulgado até o resultado final.',
+        titulo: 'Estágio na UEMG: resultados atrasados',
+        texto: 'O resultado preliminar do cadastro de reserva, previsto para 04/12, <b>ainda não saiu</b>. Os resultados serão informados <b>aqui no site</b> assim que forem divulgados e a situação se regularizar.',
         numeros: [
-          { n: '27/11', r: 'prova, às 17h' },
-          { n: '04/12', r: 'resultado preliminar' },
-          { n: '14/12', r: 'resultado final' }
+          { n: '27/11', r: 'prova realizada' },
+          { n: 'Em atraso', r: 'resultado preliminar' }
         ],
-        rotuloPrazo: 'para o resultado final',
-        textoLonge: 'Prova em 27/11, às 17h, na sala do 7º período',
-        textoUltimoDia: 'Resultado final hoje',
+        semContagem: true,
         acao: 'Ver a seleção',
         extraTexto: 'Ver o cronograma',
         extraLink: 'estagio-inclua.html#cronograma'

@@ -1093,6 +1093,7 @@
      saem de ferramentas/stories/ (stories.json + gerar.js). */
   var STORIES = {
     'tribunal-do-juri': { img: 'assets/stories/tribunal-do-juri.jpg', ate: '2026-11-25' },
+    'encontro': { img: 'assets/stories/encontro-academico.jpg', ate: '2026-12-08' },
     'natal': { img: 'assets/stories/natal-da.jpg', ate: '2026-12-08' },
     'vestibular': { img: 'assets/stories/vestibular.jpg', ate: '2027-01-17' },
     'mostra-profissoes': { img: 'assets/stories/mostra-profissoes.jpg', ate: '2026-11-13' },

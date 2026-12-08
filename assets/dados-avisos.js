@@ -36,6 +36,14 @@ window.DADOS_AVISOS = {
   avisos: [
     {
       tipo: 'atencao',
+      de: '2026-12-08',
+      ate: '2026-12-31',
+      texto: 'Estágio Institucional na UEMG (cadastro de reserva): os resultados estão atrasados. Serão informados aqui no site assim que saírem e a situação se regularizar.',
+      link: 'estagio-inclua.html#resultados',
+      textoLink: 'ver a situação'
+    },
+    {
+      tipo: 'atencao',
       de: '2026-12-04',
       ate: '2026-12-29',
       texto: 'Vestibular UEMG 2027: inscrições abertas até as 23h59 de 29/12, pela página do vestibular no site da MSCONCURSOS. Taxa de R$ 30, com isenção para escola pública.',
@@ -86,9 +94,9 @@ window.DADOS_AVISOS = {
       tipo: 'novidade',
       de: '2026-11-25',
       ate: '2026-12-08',
-      texto: 'Confraternização do Diretório Acadêmico: 08/12, no horário do intervalo. Cada um pode levar algo para partilhar; confirme a sua presença.',
-      link: 'diretorio-academico.html#natal',
-      textoLink: 'confirmar presença'
+      texto: 'Encontro Acadêmico do Diretório Acadêmico: terça, 08/12, no horário do intervalo. Cada um traz uma coisa para compartilhar.',
+      link: 'diretorio-academico.html#encontro',
+      textoLink: 'ver o convite'
     },
     {
       tipo: 'atencao',

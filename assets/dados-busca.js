@@ -146,13 +146,13 @@ window.DADOS_BUSCA = {
     },
     {
       t: 'Estágio na UEMG e Monitoria INCLUA 2027',
-      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Inscrições até 09/11, prova escrita, cronograma e edital. Monitoria do Programa INCLUA, edital em breve.',
+      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Prova realizada em 27/11; resultados atrasados. Cronograma e edital. Monitoria do Programa INCLUA, edital em breve.',
       u: 'estagio-inclua.html',
       k: 'estagio institucional nao obrigatorio remunerado uemg bolsa estagiario cadastro de reserva prova escrita redacao texto comissao local edital proex coac 07/2026 08/2026 monitoria inclua monitor paeei educacao especial inclusiva deficiencia autismo tea tdah plano de atendimento especializado pae auxilio transporte termo de compromisso tce'
     },
     {
       t: 'PEAES Veteranos 2027 · assistência estudantil',
-      d: 'Auxílios de moradia, transporte, alimentação, inclusão digital, creche, saúde, cultura e esporte. Inscrições até 04/12 no Sistema PEAES (prazo prorrogado), com passo a passo, documentos e modelos.',
+      d: 'Auxílios de moradia, transporte, alimentação, inclusão digital, creche, saúde, cultura e esporte. Inscrições encerradas em 04/12. Cronograma, recursos e resultado.',
       u: 'peaes.html',
       k: 'peaes veteranos 2027 auxilio assistencia estudantil bolsa moradia transporte alimentacao inclusao digital creche saude cultura esporte pcd deficiencia apoio didatico renda per capita salario minimo cadunico procan documentos declaracao composicao familiar edital proex coac 06/2026 inscricao sistema peaes recurso resultado'
     },
