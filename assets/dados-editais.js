@@ -576,28 +576,37 @@ window.DADOS_EDITAIS = {
     },
     {
       titulo: 'Estágio Institucional na UEMG · Seleção 2027',
-      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Prova realizada em 27/11. Os resultados estão atrasados e serão informados aqui assim que saírem.',
+      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Prova realizada em 27/11. Cronograma retificado pela UEMG: resultado preliminar em 15/12 e final em 23/12.',
       tipo: 'outro',
       abre: '2026-10-23',
       /* a inscrição fechou em 09/11; o item fica na inicial até o resultado final (pedido do coordenador em 24/11) */
-      /* 08/12: resultados ATRASADOS, sem nova data. Fica até 31/12 ou até a situação se regularizar */
-      encerra: '2026-12-31',
+      /* retificação do Anexo I: preliminar em 15/12, recurso em 16 e 17/12, final em 23/12 */
+      encerra: '2026-12-23',
       link: 'estagio-inclua.html',
-      publicado: '2026-12-08',
+      publicado: '2026-12-10',
       naLista: false,
+      marcos: [
+        { data: '2026-12-15', rotulo: 'para o resultado preliminar', hoje: 'Resultado preliminar previsto para hoje' },
+        { data: '2026-12-17', rotulo: 'para o fim do recurso', hoje: 'Último dia do recurso' },
+        { data: '2026-12-23', rotulo: 'para o resultado final', hoje: 'Resultado final previsto para hoje' }
+      ],
 
       destaque: {
         tema: 'selecao',
         imagem: 'assets/eventos/selecao-estagio-inclua-2027-pessoas.webp',
         imagemAlt: 'Ilustração de três estudantes conversando em volta de uma mesa com papéis e um notebook',
         eyebrow: 'Estágio Institucional na UEMG · Edital PROEX/COAC nº 07/2026',
-        titulo: 'Estágio na UEMG: resultados atrasados',
-        texto: 'O resultado preliminar do cadastro de reserva, previsto para 04/12, <b>ainda não saiu</b>. Os resultados serão informados <b>aqui no site</b> assim que forem divulgados e a situação se regularizar.',
+        titulo: 'Estágio na UEMG: novo cronograma',
+        texto: 'A UEMG adiou os resultados do cadastro de reserva: o <b>resultado preliminar sai em 15/12</b>, o recurso é em 16 e 17/12 e o <b>resultado final sai em 23/12</b>.',
+        fixoTexto: 'Novo cronograma: resultado preliminar em 15/12 e resultado final em 23/12.',
         numeros: [
-          { n: '27/11', r: 'prova realizada' },
-          { n: 'Em atraso', r: 'resultado preliminar' }
+          { n: '15/12', r: 'resultado preliminar' },
+          { n: '16 e 17/12', r: 'recurso' },
+          { n: '23/12', r: 'resultado final' }
         ],
-        semContagem: true,
+        rotuloPrazo: 'para o resultado final',
+        textoLonge: 'Resultado preliminar em 15/12 e final em 23/12',
+        textoUltimoDia: 'Resultado final previsto para hoje',
         acao: 'Ver a seleção',
         extraTexto: 'Ver o cronograma',
         extraLink: 'estagio-inclua.html#cronograma'

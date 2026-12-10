@@ -19,6 +19,13 @@ window.DADOS_NOVIDADES = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      data: '2026-12-10',
+      titulo: 'Estágio na UEMG: novo cronograma',
+      texto: 'A UEMG retificou o cronograma do cadastro de reserva: resultado preliminar em 15/12, recurso em 16 e 17/12 e resultado final em 23/12. A convocação começa em 04/01/2027.',
+      link: 'estagio-inclua.html#cronograma',
+      textoLink: 'ver o cronograma'
+    },
+    {
       data: '2026-12-08',
       titulo: 'Estágio na UEMG: resultados atrasados',
       texto: 'O resultado preliminar do cadastro de reserva, previsto para 04/12, ainda não saiu. Os resultados serão informados no site assim que forem divulgados e a situação se regularizar.',

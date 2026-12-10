@@ -146,7 +146,7 @@ window.DADOS_BUSCA = {
     },
     {
       t: 'Estágio na UEMG e Monitoria INCLUA 2027',
-      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Prova realizada em 27/11; resultados atrasados. Cronograma e edital. Monitoria do Programa INCLUA, edital em breve.',
+      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Resultado preliminar em 15/12 e final em 23/12. Cronograma e edital. Monitoria do Programa INCLUA, edital em breve.',
       u: 'estagio-inclua.html',
       k: 'estagio institucional nao obrigatorio remunerado uemg bolsa estagiario cadastro de reserva prova escrita redacao texto comissao local edital proex coac 07/2026 08/2026 monitoria inclua monitor paeei educacao especial inclusiva deficiencia autismo tea tdah plano de atendimento especializado pae auxilio transporte termo de compromisso tce'
     },

@@ -891,15 +891,15 @@ Cartaz e lembrete do DA enviados pelo coordenador: a confraternização de 08/12
 Acadêmico**. Seção `#encontro` em `diretorio-academico.html` (`.da-encontro`, `data-ate="2026-12-08"`), linha do tempo,
 item `org: 'da'` em `dados-editais.js`, aviso, novidade e Stories. Arte em `assets/da/encontro-academico*.webp`.
 
-## Estágio Institucional: resultados atrasados (aviso de 08/12/2026)
+## Estágio Institucional: cronograma retificado (10/12/2026)
 
-O coordenador pediu para comunicar que os resultados do cadastro de reserva (Edital PROEX/COAC nº 07/2026) **estão
-atrasados** e serão informados no site assim que saírem e a situação se regularizar. **Não há data nova: não inventar.**
-Nota `#resultados` em `estagio-inclua.html`, item do painel (`semContagem`, até 31/12), aviso, novidade e calendário.
-O menu e a lista `#inscritos` foram de 14/12 para 31/12, porque a seleção continua.
-**Quando o resultado sair:** tirar a nota, pôr as datas no cronograma (as linhas sem data usam `data-de="2027-12-31"`),
-no calendário e no painel, e voltar com o link do formulário de recurso II (está em comentário na seção `#convocacao`).
-**Depois do resultado final:** apagar a seção `#inscritos`.
+Em 08/12 o site avisou que os resultados estavam atrasados. A retificação do Anexo I (assinada em 04/12, achada em 10/12 na
+página oficial) deu as datas novas: **preliminar 15/12, recurso 16 e 17/12, análise 18 a 21/12, final 23/12, convocação a
+partir de 04/01/2027**. Página oficial, onde os resultados saem (não aparece em buscadores):
+https://www.uemg.br/component/phocadownload/category/5232-edital-proex-coac-n-07-2026-estagio-nao-obrigatorio-2027
+A nota `#resultados`, o cronograma, o painel (`marcos`), o calendário, o mural e as novidades têm as datas novas. O formulário
+de recurso II aparece sozinho de 15 a 17/12. O menu e a lista `#inscritos` ficam até 31/12.
+**Quando o resultado sair:** trocar a nota `#resultados`. **Depois do final:** apagar a seção `#inscritos`.
 
 ## Prevenção à COVID-19, comunicado do DA (no ar desde 25/11/2026)
 
