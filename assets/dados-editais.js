@@ -764,8 +764,9 @@ window.DADOS_EDITAIS = {
       encerra: '2026-12-18',
       link: 'enade.html',
       publicado: '2026-09-30',
-      /* e obrigacao do curso, nao edital: so no painel da inicial */
       naLista: false,
+      /* fora da inicial desde 16/12/2026, pedido do coordenador; a pagina enade.html continua no menu ate 18/12 */
+      naInicial: false,
 
       destaque: {
         tema: 'enade',
