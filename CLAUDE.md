@@ -899,7 +899,8 @@ partir de 04/01/2027**. Página oficial, onde os resultados saem (não aparece e
 https://www.uemg.br/component/phocadownload/category/5232-edital-proex-coac-n-07-2026-estagio-nao-obrigatorio-2027
 A nota `#resultados`, o cronograma, o painel (`marcos`), o calendário, o mural e as novidades têm as datas novas. O formulário
 de recurso II aparece sozinho de 15 a 17/12. O menu e a lista `#inscritos` ficam até 31/12.
-**Quando o resultado sair:** trocar a nota `#resultados`. **Depois do final:** apagar a seção `#inscritos`.
+**Resultado preliminar publicado em 15/12** (no ar em 16/12): 4 classificados em Guanhães. A nota `#resultados` leva ao PDF
+oficial, sem repetir nomes nem dizer quem foi desclassificado. **Em 23/12:** trocar pelo resultado final. **Depois do final:** apagar a seção `#inscritos`.
 
 ## Prevenção à COVID-19, comunicado do DA (no ar desde 25/11/2026)
 

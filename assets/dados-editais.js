@@ -576,14 +576,14 @@ window.DADOS_EDITAIS = {
     },
     {
       titulo: 'Estágio Institucional na UEMG · Seleção 2027',
-      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Prova realizada em 27/11. Cronograma retificado pela UEMG: resultado preliminar em 15/12 e final em 23/12.',
+      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Prova realizada em 27/11. Resultado preliminar publicado em 15/12; recurso em 16 e 17/12 e resultado final em 23/12.',
       tipo: 'outro',
       abre: '2026-10-23',
       /* a inscrição fechou em 09/11; o item fica na inicial até o resultado final (pedido do coordenador em 24/11) */
       /* retificação do Anexo I: preliminar em 15/12, recurso em 16 e 17/12, final em 23/12 */
       encerra: '2026-12-23',
-      link: 'estagio-inclua.html',
-      publicado: '2026-12-10',
+      link: 'estagio-inclua.html#resultados',
+      publicado: '2026-12-16',
       naLista: false,
       marcos: [
         { data: '2026-12-15', rotulo: 'para o resultado preliminar', hoje: 'Resultado preliminar previsto para hoje' },
@@ -596,18 +596,18 @@ window.DADOS_EDITAIS = {
         imagem: 'assets/eventos/selecao-estagio-inclua-2027-pessoas.webp',
         imagemAlt: 'Ilustração de três estudantes conversando em volta de uma mesa com papéis e um notebook',
         eyebrow: 'Estágio Institucional na UEMG · Edital PROEX/COAC nº 07/2026',
-        titulo: 'Estágio na UEMG: novo cronograma',
-        texto: 'A UEMG adiou os resultados do cadastro de reserva: o <b>resultado preliminar sai em 15/12</b>, o recurso é em 16 e 17/12 e o <b>resultado final sai em 23/12</b>.',
-        fixoTexto: 'Novo cronograma: resultado preliminar em 15/12 e resultado final em 23/12.',
+        titulo: 'Estágio na UEMG: saiu o resultado preliminar',
+        texto: 'A UEMG publicou o resultado preliminar do cadastro de reserva, com 4 classificados em Guanhães. <b>Recurso em 16 e 17/12</b>; o <b>resultado final sai em 23/12</b>.',
+        fixoTexto: 'Saiu o resultado preliminar. Recurso em 16 e 17/12; resultado final em 23/12.',
         numeros: [
           { n: '15/12', r: 'resultado preliminar' },
           { n: '16 e 17/12', r: 'recurso' },
           { n: '23/12', r: 'resultado final' }
         ],
         rotuloPrazo: 'para o resultado final',
-        textoLonge: 'Resultado preliminar em 15/12 e final em 23/12',
+        textoLonge: 'Resultado final em 23/12',
         textoUltimoDia: 'Resultado final previsto para hoje',
-        acao: 'Ver a seleção',
+        acao: 'Ver o resultado',
         extraTexto: 'Ver o cronograma',
         extraLink: 'estagio-inclua.html#cronograma'
       }

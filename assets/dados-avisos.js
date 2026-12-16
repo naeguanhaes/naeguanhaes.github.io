@@ -36,8 +36,16 @@ window.DADOS_AVISOS = {
   avisos: [
     {
       tipo: 'atencao',
+      de: '2026-12-16',
+      ate: '2026-12-17',
+      texto: 'Estágio Institucional na UEMG (cadastro de reserva): saiu o resultado preliminar. O recurso é só em 16 e 17/12; o resultado final sai em 23/12.',
+      link: 'estagio-inclua.html#resultados',
+      textoLink: 'ver o resultado'
+    },
+    {
+      tipo: 'atencao',
       de: '2026-12-10',
-      ate: '2026-12-23',
+      ate: '2026-12-15',
       texto: 'Estágio Institucional na UEMG (cadastro de reserva): saiu o novo cronograma. Resultado preliminar em 15/12, recurso em 16 e 17/12 e resultado final em 23/12.',
       link: 'estagio-inclua.html#cronograma',
       textoLink: 'ver o cronograma'

@@ -19,6 +19,13 @@ window.DADOS_NOVIDADES = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      data: '2026-12-16',
+      titulo: 'Estágio na UEMG: saiu o resultado preliminar',
+      texto: 'A UEMG publicou o resultado preliminar do cadastro de reserva, com 4 classificados em Guanhães. Recurso em 16 e 17/12 e resultado final em 23/12.',
+      link: 'estagio-inclua.html#resultados',
+      textoLink: 'ver o resultado'
+    },
+    {
       data: '2026-12-10',
       titulo: 'Estágio na UEMG: novo cronograma',
       texto: 'A UEMG retificou o cronograma do cadastro de reserva: resultado preliminar em 15/12, recurso em 16 e 17/12 e resultado final em 23/12. A convocação começa em 04/01/2027.',
