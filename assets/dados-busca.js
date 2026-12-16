@@ -145,10 +145,10 @@ window.DADOS_BUSCA = {
       k: 'uemg mais permanencia apoio a formacao auxilio extra extraordinario 500 reais quinhentos parcela unica peaes deferido adesao formulario apoio didatico pedagogico inclusao digital livros material notebook edital proex coac 09/2026 assistencia estudantil dinheiro'
     },
     {
-      t: 'Estágio na UEMG e Monitoria INCLUA 2027',
-      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Resultado preliminar publicado em 15/12; final em 23/12. Cronograma e edital. Monitoria do Programa INCLUA, edital em breve.',
+      t: 'Estágio Institucional na UEMG 2027',
+      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Resultado preliminar publicado em 15/12; final em 23/12. Cronograma e edital.',
       u: 'estagio-inclua.html',
-      k: 'estagio institucional nao obrigatorio remunerado uemg bolsa estagiario cadastro de reserva prova escrita redacao texto comissao local edital proex coac 07/2026 08/2026 monitoria inclua monitor paeei educacao especial inclusiva deficiencia autismo tea tdah plano de atendimento especializado pae auxilio transporte termo de compromisso tce'
+      k: 'estagio institucional nao obrigatorio remunerado uemg bolsa estagiario cadastro de reserva prova escrita redacao texto edital proex coac 07/2026 resultado preliminar final classificados recurso auxilio transporte termo de compromisso tce'
     },
     {
       t: 'PEAES Veteranos 2027 · assistência estudantil',

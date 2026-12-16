@@ -135,7 +135,7 @@ window.DADOS_AVISOS = {
       de: '2026-11-24',
       ate: '2026-11-27',
       texto: 'Estágio Institucional na UEMG: saiu a lista das inscrições homologadas de Guanhães. A prova é na sexta, 27/11, às 17h, na sala do 7º período de Direito.',
-      link: 'estagio-inclua.html#inscritos',
+      link: 'estagio-inclua.html#resultados',
       textoLink: 'ver a lista'
     },
     {

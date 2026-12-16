@@ -106,7 +106,7 @@ window.DADOS_NOVIDADES = {
       data: '2026-11-25',
       titulo: 'Estágio na UEMG: inscrições homologadas de Guanhães',
       texto: 'A lista dos 14 estudantes de Guanhães com inscrição homologada está na página do Estágio na UEMG. A prova é na sexta, 27/11, às 17h, na sala do 7º período de Direito.',
-      link: 'estagio-inclua.html#inscritos',
+      link: 'estagio-inclua.html#resultados',
       textoLink: 'ver a lista'
     },
     {
@@ -307,8 +307,8 @@ window.DADOS_NOVIDADES = {
     },
     {
       data: '2026-10-27',
-      titulo: 'Estágio na UEMG e Monitoria INCLUA',
-      texto: 'Página do Estágio Institucional 2027: quem pode, passo a passo, a prova escrita, o cronograma e o edital para baixar. A Monitoria INCLUA entra quando o edital sair.',
+      titulo: 'Estágio Institucional na UEMG',
+      texto: 'Página do Estágio Institucional 2027: quem pode, passo a passo, a prova escrita, o cronograma e o edital para baixar.',
       link: 'estagio-inclua.html',
       textoLink: 'ver a página'
     },

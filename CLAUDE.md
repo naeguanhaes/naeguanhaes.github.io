@@ -621,7 +621,12 @@ recurso 10 e 11/12, resultado dos recursos 15/12, análise 16 a 23/12, resultado
 `data-ate="2026-12-18"` para `2027-01-11`. Passo a passo e modelos saem em 04/12 pelo `data-ate`; o
 `nae:revisar-em` pede releitura em 05/12, 31/12 e 12/01/2027.
 
-## Estágio na UEMG e Monitoria INCLUA (no ar desde 27/10/2026)
+## Estágio Institucional na UEMG (no ar desde 27/10/2026)
+
+**Corrigido em 16/12/2026 pelo coordenador: a página é só do Estágio Institucional, o processo não é do INCLUA.** Título, menu,
+arte (`assets/eventos/estagio-institucional-2027*.webp`), prévia e textos ficaram sem o INCLUA, e a seção `#inclua` saiu (está no
+git). O endereço continua `estagio-inclua.html`, para não quebrar links já enviados. Se sair edital da Monitoria INCLUA, fazer
+**página própria**. Na mesma data saiu a lista dos 14 inscritos (`#inscritos`): ficam só os 4 classificados. O texto abaixo é histórico.
 
 `estagio-inclua.html` (menu "Editais e bolsas", depois do PEAES, `data-ate="2026-12-31"`)
 explica o Edital PROEX/COAC nº 07/2026, Estágio Institucional Não Obrigatório: bolsa de
@@ -898,9 +903,9 @@ página oficial) deu as datas novas: **preliminar 15/12, recurso 16 e 17/12, an�
 partir de 04/01/2027**. Página oficial, onde os resultados saem (não aparece em buscadores):
 https://www.uemg.br/component/phocadownload/category/5232-edital-proex-coac-n-07-2026-estagio-nao-obrigatorio-2027
 A nota `#resultados`, o cronograma, o painel (`marcos`), o calendário, o mural e as novidades têm as datas novas. O formulário
-de recurso II aparece sozinho de 15 a 17/12. O menu e a lista `#inscritos` ficam até 31/12.
+de recurso II aparece sozinho de 15 a 17/12. O menu fica até 31/12.
 **Resultado preliminar publicado em 15/12** (no ar em 16/12): 4 classificados em Guanhães. A nota `#resultados` leva ao PDF
-oficial e traz os nomes dos 4 classificados (pedido do coordenador), sem dizer quem foi desclassificado. Apagar os nomes depois da seleção. **Em 23/12:** trocar pelo resultado final. **Depois do final:** apagar a seção `#inscritos`.
+oficial e traz os nomes dos 4 classificados (pedido do coordenador), sem dizer quem foi desclassificado. **Em 23/12:** trocar pelo resultado final. **Depois da seleção:** apagar os nomes.
 
 ## Prevenção à COVID-19, comunicado do DA (no ar desde 25/11/2026)
 
