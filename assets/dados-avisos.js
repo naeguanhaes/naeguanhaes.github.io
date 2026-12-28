@@ -36,6 +36,14 @@ window.DADOS_AVISOS = {
   avisos: [
     {
       tipo: 'atencao',
+      de: '2026-12-28',
+      ate: '2027-01-31',
+      texto: 'UEMG + Permanência: o auxílio de R$ 500 ainda não foi pago. O recurso do Estado só foi liberado para a UEMG em 22/12, e a expectativa é de pagamento no início de 2027, ainda sem data.',
+      link: 'permanencia.html#pagamento',
+      textoLink: 'ler o comunicado'
+    },
+    {
+      tipo: 'atencao',
       de: '2026-12-16',
       ate: '2026-12-17',
       texto: 'Estágio Institucional na UEMG (cadastro de reserva): saiu o resultado preliminar. O recurso é só em 16 e 17/12; o resultado final sai em 23/12.',

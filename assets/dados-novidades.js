@@ -19,6 +19,20 @@ window.DADOS_NOVIDADES = {
   atualizadoEm: '2026-11-03',
   itens: [
     {
+      data: '2026-12-28',
+      titulo: 'UEMG + Permanência: aviso sobre o pagamento',
+      texto: 'O auxílio de R$ 500 ainda não foi pago. O recurso do Estado só foi liberado para a UEMG em 22/12, e a expectativa é de pagamento no início de 2027. As parcelas regulares do PEAES já foram pagas.',
+      link: 'permanencia.html#pagamento',
+      textoLink: 'ler o comunicado'
+    },
+    {
+      data: '2026-12-28',
+      titulo: 'Estágio na UEMG: saiu o resultado final',
+      texto: 'A UEMG publicou o resultado final do cadastro de reserva, com 4 classificados em Guanhães. A convocação pode começar em 04/01/2027, conforme as vagas da Unidade.',
+      link: 'estagio-inclua.html#resultados',
+      textoLink: 'ver o resultado'
+    },
+    {
       data: '2026-12-16',
       titulo: 'Estágio na UEMG: saiu o resultado preliminar',
       texto: 'A UEMG publicou o resultado preliminar do cadastro de reserva, com 4 classificados em Guanhães. Recurso em 16 e 17/12 e resultado final em 23/12.',

@@ -549,6 +549,34 @@ window.DADOS_EDITAIS = {
       }
     },
     {
+      titulo: 'UEMG + Permanência · aviso sobre o pagamento',
+      resumo: 'O auxílio de R$ 500,00 ainda não foi pago: o recurso do Estado só foi liberado para a UEMG em 22/12, e a expectativa é de pagamento no início de 2027, sem data confirmada.',
+      tipo: 'assistencia',
+      abre: '2026-12-28',
+      encerra: '2027-01-31',
+      link: 'permanencia.html#pagamento',
+      publicado: '2026-12-28',
+      /* comunicado, nao edital: so no painel da inicial. Tirar quando o pagamento cair */
+      naLista: false,
+
+      destaque: {
+        tema: 'permanencia',
+        imagem: 'assets/eventos/uemg-permanencia-2026-pessoas.webp',
+        imagemAlt: 'Ilustração de três estudantes olhando para o alto, sobre formas em amarelo, laranja e verde',
+        eyebrow: 'Comunicado · Edital PROEX/COAC nº 09/2026',
+        titulo: 'UEMG + Permanência: pagamento atrasado',
+        texto: 'O auxílio de R$ 500 <b>ainda não foi pago</b>. O recurso do Estado só foi liberado para a UEMG em 22/12, e a <b>expectativa é de pagamento no início de 2027</b>, ainda sem data confirmada.',
+        numeros: [
+          { n: 'R$ 500', r: 'em parcela única' },
+          { n: 'Início de 2027', r: 'expectativa de pagamento' }
+        ],
+        semContagem: true,
+        acao: 'Ler o comunicado',
+        extraTexto: 'Compartilhar no WhatsApp',
+        extraLink: 'https://wa.me/?text=%2AUEMG%20%2B%20Perman%C3%AAncia%202026%3A%20aviso%20sobre%20o%20pagamento%2A%0AO%20aux%C3%ADlio%20de%20R%24%20500%2C00%20ainda%20n%C3%A3o%20foi%20pago.%20A%20UEMG%20informou%20que%20o%20recurso%20do%20Estado%20s%C3%B3%20foi%20liberado%20no%20fim%20de%20dezembro%20e%20que%20a%20expectativa%20%C3%A9%20pagar%20no%20in%C3%ADcio%20de%202027%2C%20ainda%20sem%20data%20confirmada.%0A%0A%E2%80%A2%20As%20parcelas%20regulares%20do%20PEAES%20j%C3%A1%20foram%20pagas%20no%20in%C3%ADcio%20de%20dezembro%0A%E2%80%A2%20O%20aux%C3%ADlio%20ser%C3%A1%20pago%20em%20parcela%20%C3%BAnica%0A%0A%2AComunicado%20completo%20no%20site%20do%20NAE%3A%2A%0Ahttps%3A%2F%2Fnaeguanhaes.github.io%2Fpermanencia.html%3Futm_source%3Dwhatsapp%26utm_campaign%3Dpagamento-permanencia%23pagamento'
+      }
+    },
+    {
       titulo: 'UEMG + Permanência · Apoio à Formação 2026',
       resumo: 'Auxílio extra de R$ 500,00, em parcela única, para quem já teve benefício deferido no PEAES (editais de 2025 e 2026). Sem nova análise socioeconômica e sem disputa por vagas. Adesão pelo formulário até 11/11.',
       tipo: 'assistencia',
@@ -576,7 +604,7 @@ window.DADOS_EDITAIS = {
     },
     {
       titulo: 'Estágio Institucional na UEMG · Seleção 2027',
-      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Prova realizada em 27/11. Resultado preliminar publicado em 15/12; recurso em 16 e 17/12 e resultado final em 23/12.',
+      resumo: 'Estágio remunerado dentro da UEMG, com bolsa de R$ 910,59 e R$ 275,00 de auxílio-transporte, 20 horas por semana. Prova realizada em 27/11. Resultado final publicado em dezembro; convocação a partir de 04/01/2027.',
       tipo: 'outro',
       abre: '2026-10-23',
       /* a inscrição fechou em 09/11; o item fica na inicial até o resultado final (pedido do coordenador em 24/11) */

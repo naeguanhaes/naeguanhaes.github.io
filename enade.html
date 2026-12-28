@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ENADE 2026 · Engenharia Civil | NAE Guanhães</title>
 <meta name="description" content="ENADE 2026 para Engenharia Civil da UEMG Guanhães: formandos precisam do Questionário do Estudante e da prova, em 29/11, para colar grau. Ingressantes preenchem o questionário de 01/10 a 18/12.">
-<meta name="nae:revisar-em" content="2026-12-19">
+<meta name="nae:revisar-em" content="">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NAE Guanhães · Núcleo de Apoio ao Estudante">
 <meta property="og:locale" content="pt_BR">
@@ -91,7 +91,7 @@ try{var f=localStorage.getItem("nae:fonte");if(f&&f!=="1")document.documentEleme
     <div class="nav-grupo" data-grupo="Editais e bolsas" style="--c: var(--ambar)">
       <a class="nav-link" href="peaes.html" data-ate="2027-01-11" style="--c: #AA4520"><i class="dot"></i>PEAES Veteranos 2027</a>
       <a class="nav-link" href="estagio-inclua.html" data-ate="2026-12-31" style="--c: #4A6329"><i class="dot"></i>Estágio Institucional UEMG</a>
-      <a class="nav-link" href="permanencia.html" data-ate="2026-11-27" style="--c: #B02E09"><i class="dot"></i>UEMG + Permanência</a>
+      <a class="nav-link" href="permanencia.html" data-ate="2027-01-31" style="--c: #B02E09"><i class="dot"></i>UEMG + Permanência</a>
       <a class="nav-link" href="estagio-inss.html" data-ate="2027-01-04" style="--c: #005BB8"><i class="dot"></i>Estágio no INSS</a>
       <a class="nav-link" href="estagio-mpmg.html" data-ate="2026-11-26" style="--c: #8E1B1B"><i class="dot"></i>Estágio no MPMG (pós-graduação)</a>
       <a class="nav-link" href="estagio-tre.html" data-ate="2026-11-24" style="--c: #123E73"><i class="dot"></i>Estágio no TRE-MG (Cartório Eleitoral)</a>
@@ -299,7 +299,7 @@ try{var f=localStorage.getItem("nae:fonte");if(f&&f!=="1")document.documentEleme
     </div>
   </div>
 
-  <div class="card col reveal" style="--c: var(--verde)">
+  <div class="card col reveal" data-ate="2026-12-18" style="--c: var(--verde)">
     <span class="rotulo">Espalhe a notícia</span>
     <h2>Mande para a sua turma</h2>
     <p>Um colega que esquecer o questionário pode ficar sem colar grau. Vale mandar no grupo.</p>
@@ -330,7 +330,7 @@ try{var f=localStorage.getItem("nae:fonte");if(f&&f!=="1")document.documentEleme
       <a href="privacidade.html">Privacidade</a>
     </div>
     <p class="assinatura">Site desenvolvido por <b>Jonatan Barbosa Silva</b></p>
-    <p class="foot-versao">Site conferido e atualizado em 16 de dezembro de 2026</p>
+    <p class="foot-versao">Site conferido e atualizado em 28 de dezembro de 2026</p>
   </div>
 </footer>
 
@@ -348,7 +348,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var prova = selo.getAttribute('data-prova');
   var faltam = Math.round((new Date(prova + 'T12:00:00') - new Date(U.hojeISO() + 'T12:00:00')) / 86400000);
   if (faltam >= 0 && faltam <= 10) selo.classList.add('urgente');
-  if (faltam < 0)         txt.textContent = 'Prova realizada em 29/11. Ingressantes: questionário até 18/12';
+  if (faltam < 0)         txt.textContent = 'Prova realizada em 29/11. Questionário dos ingressantes: encerrado em 18/12';
   else if (faltam === 0)  txt.textContent = 'É hoje: dia da prova do ENADE';
   else if (faltam === 1)  txt.textContent = 'Falta 1 dia para a prova';
   else                    txt.textContent = 'Faltam ' + faltam + ' dias para a prova';

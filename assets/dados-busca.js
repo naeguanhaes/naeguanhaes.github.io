@@ -140,13 +140,13 @@ window.DADOS_BUSCA = {
     },
     {
       t: 'UEMG + Permanência 2026 · Apoio à Formação',
-      d: 'Auxílio extra de R$ 500,00, em parcela única, para quem já teve benefício deferido no PEAES. Sem nova análise socioeconômica. Adesão até 11/11, modalidades, cronograma e edital.',
+      d: 'Auxílio extra de R$ 500,00, em parcela única, para quem já teve benefício deferido no PEAES. Comunicado sobre o atraso do pagamento, modalidades, cronograma e edital.',
       u: 'permanencia.html',
-      k: 'uemg mais permanencia apoio a formacao auxilio extra extraordinario 500 reais quinhentos parcela unica peaes deferido adesao formulario apoio didatico pedagogico inclusao digital livros material notebook edital proex coac 09/2026 assistencia estudantil dinheiro'
+      k: 'pagamento atrasado atraso quando cai deposito uemg mais permanencia apoio a formacao auxilio extra extraordinario 500 reais quinhentos parcela unica peaes deferido adesao formulario apoio didatico pedagogico inclusao digital livros material notebook edital proex coac 09/2026 assistencia estudantil dinheiro'
     },
     {
       t: 'Estágio Institucional na UEMG 2027',
-      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Resultado preliminar publicado em 15/12; final em 23/12. Cronograma e edital.',
+      d: 'Estágio Institucional Não Obrigatório com bolsa de R$ 910,59 e auxílio-transporte, 20 horas por semana. Resultado final publicado. Cronograma e edital.',
       u: 'estagio-inclua.html',
       k: 'estagio institucional nao obrigatorio remunerado uemg bolsa estagiario cadastro de reserva prova escrita redacao texto edital proex coac 07/2026 resultado preliminar final classificados recurso auxilio transporte termo de compromisso tce'
     },

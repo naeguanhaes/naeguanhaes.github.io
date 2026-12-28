@@ -661,6 +661,12 @@ Paleta da arte em `.pg-perm`; painel da inicial com `tema: 'permanencia'`. PDFs 
 2027** (e o `peaes.html` tem uma chamada para cá). O `nae:revisar-em` pede releitura em
 12/11, 19/11 e 28/11; depois de 27/11 o processo acabou e a página pode sair do menu.
 
+**Pagamento atrasado (comunicado de 28/12/2026):** a Direção pediu para divulgar o informe da PROEX/COAC aos beneficiários: o
+recurso do Estado só foi liberado em 22/12, e a expectativa é pagar no início de 2027, **sem data** (não inventar). Seção
+`#pagamento` no topo da página, com o comunicado na íntegra (sem nomes nem e-mails), item do painel (`semContagem`), cartão em
+`auxilios.html`, aviso e novidade, tudo até 31/01/2027; o menu voltou com `data-ate="2027-01-31"`. Quando houver data ou o
+dinheiro cair, trocar o texto. O `nae:revisar-em` lembra em 15/01 e 31/01.
+
 ## Guia de neurodiversidade (no ar desde 05/11/2026)
 
 `neurodiversidade.html` (sem item próprio no menu: fica dentro de "Apoio psicológico", que a
@@ -905,7 +911,7 @@ https://www.uemg.br/component/phocadownload/category/5232-edital-proex-coac-n-07
 A nota `#resultados`, o cronograma, o painel (`marcos`), o calendário, o mural e as novidades têm as datas novas. O formulário
 de recurso II aparece sozinho de 15 a 17/12. O menu fica até 31/12.
 **Resultado preliminar publicado em 15/12** (no ar em 16/12): 4 classificados em Guanhães. A nota `#resultados` leva ao PDF
-oficial e traz os nomes dos 4 classificados (pedido do coordenador), sem dizer quem foi desclassificado. **Em 23/12:** trocar pelo resultado final. **Depois da seleção:** apagar os nomes.
+oficial e traz os nomes dos 4 classificados (pedido do coordenador), sem dizer quem foi desclassificado. **Resultado final** no ar em 28/12 (os mesmos 4). **Depois da seleção:** apagar os nomes.
 
 ## Prevenção à COVID-19, comunicado do DA (no ar desde 25/11/2026)
 
