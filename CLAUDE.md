@@ -1069,6 +1069,14 @@ plantão do NAE.**
   (matriz, atividades complementares, estágio, TCC, formatura), horários, editais, estágios e eventos, avisos, novidades,
   status do projeto e acessos, vestibular. Na virada, conferir os links das perguntas frequentes, da inicial e do Sobre que
   levariam a páginas escondidas.
-  **A mudança acontece em janeiro de 2027 por padrão.** Se o coordenador for renovado, ele avisa no chat e a mudança é
-  cancelada; sem esse aviso, aplicar. Rematrícula 2027/1 e Guia do calouro só vão ao ar se houver renovação. Havendo renovação, o site
-  continua como é hoje: **não apagar nada**, esconder (como as páginas ocultas) para poder restaurar.
+  **Regra atual, reforçada pelo coordenador em 28/12/2026: em 01/01/2027 o site fica enxuto e SÓ VOLTA AO NORMAL QUANDO ELE
+  PEDIR no chat.** Já está preparado, sem apagar nada: `ferramentas/modo-enxuto.js` transforma a cópia que vai ao ar (dentro do
+  `publicar.yml`), e o repositório continua com o site completo. Liga pela data em `ferramentas/modo-enxuto.json`
+  (`ligado`, `desde`); o `publicar.yml` tem uma publicação agendada para 00h07 de 1, 2 e 3 de janeiro. As páginas que saem
+  continuam abrindo por endereço direto (links já enviados não quebram), com `noindex` e o aviso "Página fora do menu".
+  - **Ver antes ou conferir uma mudança:** copiar o repositório para uma pasta e rodar `node ferramentas/modo-enxuto.js --copia <pasta>`.
+  - **Mexeu em `index`, `sobre`, `contato`, `calendario`, `mapa`, `perguntas-frequentes`, `404` ou `offline`?** Rode o teste
+    acima: o script para com erro se não achar o trecho que troca, e aí nada é publicado.
+  - **Para VOLTAR AO NORMAL (só a pedido):** `"ligado": false` no `modo-enxuto.json`, subir a `VERSAO`, resolver o que o
+    `checar-eventos.js` apontar (no modo enxuto ele só olha as páginas que ficam), publicar. Rematrícula 2027/1 e Guia do
+    calouro só vão ao ar depois dessa volta.

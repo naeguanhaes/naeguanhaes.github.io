@@ -127,7 +127,7 @@
 
     caixa.innerHTML = ALAS.map(function (ala) {
       var itens = ala.itens.map(function (it) {
-        var href = it.link ? it.link : (it.sala ? 'horarios.html?sala=' + it.sala + '#sala-' + it.sala : null);
+        var href = it.link ? it.link : (it.sala && !document.documentElement.hasAttribute('data-enxuto') ? 'horarios.html?sala=' + it.sala + '#sala-' + it.sala : null);
         var quem = it.quem || (it.sala ? ocupanteFixo(it.sala) : '');
         var agora = it.sala && oc[it.sala]
           ? '<b style="color:#1B7A52">● ocupada até ' + oc[it.sala].ate + '</b><br>' : '';

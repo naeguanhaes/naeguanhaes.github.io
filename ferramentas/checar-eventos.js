@@ -182,7 +182,10 @@ EDITAIS.forEach(e => {
 const INSCRICAO_TEXTO = /inscri|inscrev|cadastr|formul[aá]rio/i;
 const INSCRICAO_LINK = /forms\.gle|forms\.cloud|docs\.google\.com\/forms|lets\.events|sympla|even3|doity|inscric|inscreva/i;
 
-const paginas = fs.readdirSync(RAIZ).filter(f => f.endsWith('.html')).sort();
+const enxuto = require('./modo-enxuto.js');
+/* no modo enxuto, as páginas fora do menu não bloqueiam: só as que ficam */
+const paginas = fs.readdirSync(RAIZ).filter(f => f.endsWith('.html') &&
+  (!enxuto.ativo() || enxuto.FICAM.indexOf(f) >= 0)).sort();
 
 paginas.forEach(arquivo => {
   const { html, achados } = lerPagina(arquivo);

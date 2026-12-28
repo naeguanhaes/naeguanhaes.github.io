@@ -228,6 +228,8 @@
     var menu = document.querySelector('.nav-in');
     if (!menu || menu.querySelector('[data-atalho-turma]')) return;
 
+    /* no site enxuto a página de horários fica fora do menu */
+    if (document.documentElement.hasAttribute('data-enxuto')) return;
     var rotulo = 'Minha turma';
     if (window.DADOS_HORARIOS) {
       var t = (window.DADOS_HORARIOS.turmas || []).filter(function (x) { return x.id === id; })[0];

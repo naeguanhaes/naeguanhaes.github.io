@@ -24,6 +24,12 @@
     { t: 'Preciso de apoio psicológico', u: 'apoio.html', c: 'var(--rosa)' }
   ];
 
+  /* site enxuto (ferramentas/modo-enxuto.js): sem atalho para página que saiu do menu */
+  var ENXUTO = document.documentElement.hasAttribute('data-enxuto');
+  if (ENXUTO) {
+    ATALHOS = ATALHOS.filter(function (a) { return !/^(horarios|apoio)\.html/.test(a.u); });
+  }
+
   /* itens pré-normalizados, para a busca ficar instantânea */
   var indice = DADOS.itens.map(function (it) {
     return {
@@ -454,13 +460,13 @@
        nos avisos e dentro das ementas */
     var termoMaior = termos.some(function (t) { return t.length >= 3; });
     if (termoMaior) garantirExtras();
-    var disciplinas = termoMaior ? acharEmentas(termos) : [];
+    var disciplinas = termoMaior && !ENXUTO ? acharEmentas(termos) : [];
     var achadosData = termoMaior ? acharDatas(termos) : [];
     var achadosAviso = termoMaior ? acharEm(recados.indice, termos, 3) : [];
     /* nome de professor: usa o que foi digitado, sem a correção, e vale
        desde que a lista já tenha chegado */
     if (!termoMaior && digitados.some(function (t) { return t.length >= 2; })) garantirExtras();
-    var achadosProf = acharProfessores(digitados);
+    var achadosProf = ENXUTO ? [] : acharProfessores(digitados);
 
     if (!achados.length && !disciplinas.length && !achadosData.length && !achadosAviso.length && !achadosProf.length) {
       if (extras.estado === 'carregando') {

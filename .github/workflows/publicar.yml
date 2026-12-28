@@ -6,6 +6,10 @@ name: Publicar no GitHub Pages
 on:
   push:
     branches: [main]
+  # 1 a 3 de janeiro, 00h07 de Brasília: publica sozinho o site enxuto de 2027
+  # (ferramentas/modo-enxuto.json). Três dias seguidos, porque o GitHub às vezes atrasa.
+  schedule:
+    - cron: '7 3 1-3 1 *'
   workflow_dispatch:
 
 permissions:
@@ -43,6 +47,8 @@ jobs:
       - name: Conferir se assets/min está em dia com as origens
         run: node ferramentas/checar-minificados.js
       - name: Cobrar a troca da VERSAO do cache offline
+        # na publicação agendada não houve envio novo, não há o que comparar
+        if: github.event_name == 'push'
         env:
           # o que estava no ar antes deste envio
           NAE_BASE: ${{ github.event.before }}
@@ -57,6 +63,17 @@ jobs:
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v4
+      # De 01/01/2027 até o coordenador pedir a volta, o site que vai ao ar é o enxuto.
+      # O repositório continua com o site completo: a troca é só nesta cópia.
+      - name: Aplicar o modo enxuto, se estiver ligado
+        run: |
+          node ferramentas/modo-enxuto.js
+          if node -e "process.exit(require('./ferramentas/modo-enxuto.js').ativo() ? 0 : 1)"; then
+            node ferramentas/gerar-sitemap.js
+            node ferramentas/checar-site.js
+            node ferramentas/checar-acessibilidade.js
+            node ferramentas/checar-consistencia.js
+          fi
       - name: Carimbar a data do rodapé com o dia da publicação
         run: node ferramentas/carimbar-rodape.js
       - name: Configurar o Pages
